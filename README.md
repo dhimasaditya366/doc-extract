@@ -1,5 +1,7 @@
 # Doc Extract — business documents to validated JSON
 
+**Live demo:** https://doc-extract-phi.vercel.app · [/stats](https://doc-extract-phi.vercel.app/stats) (8 extractions/hour per visitor; runs on a free tier, so answers may come from a fallback model, and a request right after a model's cooldown expires can take ~15 s)
+
 Upload a photo or PDF of an **invoice**, a **delivery note (Indonesian *surat jalan*)** or a **purchase order** and get back **schema-validated JSON**, plus **consistency checks** on the numbers and **flags** for anything a person should look at.
 
 **Stack:** Next.js 16 (App Router, TypeScript) · Gemini vision through its OpenAI-compatible API · zod · Postgres (Supabase) for request logs · Vercel.
