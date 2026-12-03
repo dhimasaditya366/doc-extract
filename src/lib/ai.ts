@@ -107,8 +107,9 @@ export async function chatComplete(
 ): Promise<{ text: string; model: string; usage: Usage; attempts: string[] }> {
   const config = getConfig();
   const deadline = Date.now() + (opts.deadlineMs ?? 45_000);
-  // A one-page extraction from a flash model takes 2–6 s; a model still silent after 20 s is better skipped.
-  const attemptMs = opts.attemptMs ?? 20_000;
+  // Extractions take 1.5–4 s on the flash-lite models (p95 4.4 s in the eval, incl. a two-page PDF).
+  // A model still silent after 12 s is hanging, not thinking: skip to the next one.
+  const attemptMs = opts.attemptMs ?? 12_000;
   const attempts: string[] = [];
   let lastStatus: number | undefined;
   let dropReasoning = false;

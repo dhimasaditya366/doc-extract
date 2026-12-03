@@ -117,7 +117,7 @@ Latest run ([full per-document table and every wrong field](eval/results.md)):
 | Latency p50 / p95 | 1.8 s / 4.4 s |
 | Avg tokens in → out per document | 1,881 → 607 |
 | Est. cost at paid-tier prices | $0.00043 per document ($0.018 for the whole run) |
-| Model that answered | `gemini-3.5-flash-lite` (36 runs), `gemini-3.1-flash-lite` (6: one 3.5 call hung past the 20 s budget, and the cooldown routed the next 5 to 3.1); the two larger models were out of free-tier quota |
+| Model that answered | `gemini-3.5-flash-lite` (36 runs), `gemini-3.1-flash-lite` (6: one 3.5 call hung past the per-model time budget, and the cooldown routed the next 5 to 3.1); the two larger models were out of free-tier quota |
 
 *Run on 2026-12-03. Per field: dates 42/42, totals 30/30, document numbers 42/42, line quantities 183/186, unit prices 144/144, issuer tax ids 33/36.*
 
@@ -165,7 +165,7 @@ Real scans add creases, carbon copies, cut-off edges and real handwriting. The n
 - check NPWP / tax-id check digits;
 - compare the issuer with a supplier master list.
 
-**Model fallbacks and a shared cooldown.** These are reused from qms-doc-rag. On the free tier on the day of these runs, `gemini-3.8-flash` and `3.7-flash` returned 429 (daily quota), so **every eval answer came from the two flash-lite models** at the end of the chain. During the run one `3.5-flash-lite` call hung; the client gave up after 20 s, put that model on a 2-minute cooldown and answered the next five documents with `3.1-flash-lite`. Those runs scored the same. The client tries each model for up to 20 s and skips a model that has hit its daily quota for 10 minutes. The cooldown is seeded from `model_attempts` in the request log, so a cold serverless instance doesn't rediscover the outage. The numbers above are therefore for the cheapest models in the chain.
+**Model fallbacks and a shared cooldown.** These are reused from qms-doc-rag. On the free tier on the day of these runs, `gemini-3.8-flash` and `3.7-flash` returned 429 (daily quota), so **every eval answer came from the two flash-lite models** at the end of the chain. During the run one `3.5-flash-lite` call hung; the client gave up at the time budget, put that model on a 2-minute cooldown and answered the next five documents with `3.1-flash-lite`. Those runs scored the same. The client gives each model 12 s before moving on and skips a model that has hit its daily quota for 10 minutes. The budget was 20 s during the eval. The first request logged to the database then took 25 s: `3.8-flash` returned 503 and `3.7-flash` hung for the full 20 s before `3.5-flash-lite` answered. Since extractions take 1.5–4 s, the budget is now 12 s. The cooldown is seeded from `model_attempts` in the request log, so a cold serverless instance doesn't rediscover the outage. The numbers above are therefore for the cheapest models in the chain.
 
 **Downscale in the browser.** Phone photos are often 4000 px and 3–8 MB. The browser resizes them to ≤ 2000 px (JPEG q0.88) before upload, which is still ~170 dpi for an A4 page. This keeps uploads under Vercel's 4.5 MB body limit, makes them faster and uses fewer image tokens. The server still enforces 4 MB.
 
