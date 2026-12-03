@@ -1,0 +1,52 @@
+{
+  "doc_type": "invoice",
+  "doc_number": "AK/FKT/2611/0188",
+  "doc_date": "2026-11-27",
+  "due_date": "2026-12-27",
+  "po_number": "PO/KTP/2611/0133",
+  "currency": "IDR",
+  "issuer": {
+    "name": "CV Arunika Kemasan",
+    "address": "Jl. Raya Narogong Km 9 No. 21, Bantar Gebang, Bekasi 17151",
+    "tax_id": "02.468.135.7-432.000"
+  },
+  "recipient": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "line_items": [
+    {
+      "description": "Kardus single wall 40x30x30 cm",
+      "quantity": 1200,
+      "unit": "pcs",
+      "unit_price": 4850,
+      "amount": 5820000
+    },
+    {
+      "description": "Lakban coklat 48 mm x 90 m",
+      "quantity": 72,
+      "unit": "roll",
+      "unit_price": 13250,
+      "amount": 954000
+    },
+    {
+      "description": "Bubble wrap 125 cm x 50 m",
+      "quantity": 6,
+      "unit": "roll",
+      "unit_price": 162500,
+      "amount": 975000
+    },
+    {
+      "description": "Sudut karton (edge protector) 1 m",
+      "quantity": 300,
+      "unit": "pcs",
+      "unit_price": 2150,
+      "amount": 645000
+    }
+  ],
+  "subtotal": 8394000,
+  "tax_amount": 923340.0,
+  "total": 9317340.0,
+  "delivery": null
+}

@@ -1,0 +1,52 @@
+{
+  "doc_type": "invoice",
+  "doc_number": "NT-0004781",
+  "doc_date": "2026-11-28",
+  "due_date": null,
+  "po_number": null,
+  "currency": "IDR",
+  "issuer": {
+    "name": "Koperasi Karyawan Tirtamas",
+    "address": "Jl. Mawar Merah No. 4, Karawang 41361",
+    "tax_id": null
+  },
+  "recipient": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": null,
+    "tax_id": null
+  },
+  "line_items": [
+    {
+      "description": "Air mineral galon 19 L",
+      "quantity": 12,
+      "unit": "gln",
+      "unit_price": 21000,
+      "amount": 252000
+    },
+    {
+      "description": "Kopi sachet 3in1 (isi 30)",
+      "quantity": 4,
+      "unit": "pak",
+      "unit_price": 46500,
+      "amount": 186000
+    },
+    {
+      "description": "Gula pasir 1 kg",
+      "quantity": 5,
+      "unit": "kg",
+      "unit_price": 17500,
+      "amount": 87500
+    },
+    {
+      "description": "Tisu wajah 250 lembar",
+      "quantity": 10,
+      "unit": "pak",
+      "unit_price": 14000,
+      "amount": 140000
+    }
+  ],
+  "subtotal": 665500,
+  "tax_amount": 73205.0,
+  "total": 738705.0,
+  "delivery": null
+}

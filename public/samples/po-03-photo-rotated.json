@@ -1,0 +1,52 @@
+{
+  "doc_type": "purchase_order",
+  "doc_number": "PO/KTP/2611/0119",
+  "doc_date": "2026-11-03",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "issuer": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "recipient": {
+    "name": "PT Selaras Hidrolik Mandiri",
+    "address": "Ruko Galaxy Blok B No. 12, Jl. Pahlawan, Sidoarjo 61213",
+    "tax_id": "04.111.222.3-643.000"
+  },
+  "line_items": [
+    {
+      "description": "Hydraulic hose 1/2\" SAE 100R2, per metre",
+      "quantity": 50,
+      "unit": "m",
+      "unit_price": 4.2,
+      "amount": 210.0
+    },
+    {
+      "description": "Solenoid valve 4/3 CETOP 3, 24 VDC",
+      "quantity": 3,
+      "unit": "pcs",
+      "unit_price": 96.0,
+      "amount": 288.0
+    },
+    {
+      "description": "Gear pump 8 cc/rev",
+      "quantity": 2,
+      "unit": "pcs",
+      "unit_price": 145.0,
+      "amount": 290.0
+    },
+    {
+      "description": "Service labour, on-site commissioning",
+      "quantity": 6,
+      "unit": "hr",
+      "unit_price": 45.0,
+      "amount": 270.0
+    }
+  ],
+  "subtotal": 1058.0,
+  "tax_amount": 116.38,
+  "total": 1174.38,
+  "delivery": null
+}

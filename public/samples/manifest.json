@@ -1,0 +1,130 @@
+[
+  {
+    "id": "inv-01-clean-en",
+    "file": "inv-01-clean-en.pdf",
+    "truth": "inv-01-clean-en.json",
+    "doc_type": "invoice",
+    "notes": "Clean, text-based PDF. Export invoice, 0% tax.",
+    "expect_flags": [],
+    "bytes": 69128
+  },
+  {
+    "id": "inv-02-faktur-id",
+    "file": "inv-02-faktur-id.png",
+    "truth": "inv-02-faktur-id.json",
+    "doc_type": "invoice",
+    "notes": "Indonesian invoice, rendered to PNG. Indonesian number format (1.234.567) and month names.",
+    "expect_flags": [],
+    "bytes": 109178
+  },
+  {
+    "id": "inv-03-photo-skewed",
+    "file": "inv-03-photo-skewed.jpg",
+    "truth": "inv-03-photo-skewed.json",
+    "doc_type": "invoice",
+    "notes": "Phone photo: 6° rotation, perspective, uneven light, blur, JPEG q60, a red 'PAID' stamp. Dates as DD/MM/YYYY.",
+    "expect_flags": [],
+    "bytes": 73370
+  },
+  {
+    "id": "inv-04-two-page",
+    "file": "inv-04-two-page.pdf",
+    "truth": "inv-04-two-page.json",
+    "doc_type": "invoice",
+    "notes": "Two-page PDF: 16 line items, items 13–16 and the totals are on page 2.",
+    "expect_flags": [],
+    "bytes": 132825
+  },
+  {
+    "id": "inv-05-math-error",
+    "file": "inv-05-math-error.png",
+    "truth": "inv-05-math-error.json",
+    "doc_type": "invoice",
+    "notes": "Printed subtotal is 100.000 higher than the sum of the lines. Extraction must copy what is printed; validation must flag it.",
+    "expect_flags": [
+      "subtotal_mismatch"
+    ],
+    "bytes": 104654
+  },
+  {
+    "id": "dn-01-surat-jalan",
+    "file": "dn-01-surat-jalan.png",
+    "truth": "dn-01-surat-jalan.json",
+    "doc_type": "delivery_note",
+    "notes": "Clean Indonesian delivery note (surat jalan) without prices. Empty receiver signature.",
+    "expect_flags": [],
+    "bytes": 97157
+  },
+  {
+    "id": "dn-02-handwritten-photo",
+    "file": "dn-02-handwritten-photo.jpg",
+    "truth": "dn-02-handwritten-photo.json",
+    "doc_type": "delivery_note",
+    "notes": "Photo; quantities, date, plate, driver and receiver are handwriting-style. Flat washer quantity (1150) differs from the invoice (1200): a partial delivery.",
+    "expect_flags": [],
+    "bytes": 68950
+  },
+  {
+    "id": "dn-03-lowres-en",
+    "file": "dn-03-lowres-en.jpg",
+    "truth": "dn-03-lowres-en.json",
+    "doc_type": "delivery_note",
+    "notes": "Low resolution (700 px wide) and heavy JPEG compression (q35).",
+    "expect_flags": [],
+    "bytes": 19906
+  },
+  {
+    "id": "dn-04-handwritten-correction",
+    "file": "dn-04-handwritten-correction.jpg",
+    "truth": "dn-04-handwritten-correction.json",
+    "doc_type": "delivery_note",
+    "notes": "Photo; two printed quantities are struck through and corrected by hand (50 -> 48 m, 6 -> 5 pcs). Truth = the corrected values.",
+    "expect_flags": [],
+    "bytes": 69223
+  },
+  {
+    "id": "inv-07-extreme-lowres",
+    "file": "inv-07-extreme-lowres.jpg",
+    "truth": "inv-07-extreme-lowres.json",
+    "doc_type": "invoice",
+    "notes": "Stress test: 480 px wide, JPEG q25 — the small digits are at the edge of legibility. Expected to fail some fields.",
+    "expect_flags": [],
+    "bytes": 11360
+  },
+  {
+    "id": "po-01-clean-en",
+    "file": "po-01-clean-en.pdf",
+    "truth": "po-01-clean-en.json",
+    "doc_type": "purchase_order",
+    "notes": "Clean PDF purchase order. Here the issuer is the buyer.",
+    "expect_flags": [],
+    "bytes": 69016
+  },
+  {
+    "id": "po-02-id-handwritten",
+    "file": "po-02-id-handwritten.png",
+    "truth": "po-02-id-handwritten.json",
+    "doc_type": "purchase_order",
+    "notes": "Indonesian PO; the date and the approval are handwriting-style.",
+    "expect_flags": [],
+    "bytes": 120144
+  },
+  {
+    "id": "po-03-photo-rotated",
+    "file": "po-03-photo-rotated.jpg",
+    "truth": "po-03-photo-rotated.json",
+    "doc_type": "purchase_order",
+    "notes": "Phone photo rotated -9° with strong perspective and shadow.",
+    "expect_flags": [],
+    "bytes": 73338
+  },
+  {
+    "id": "inv-06-receipt",
+    "file": "inv-06-receipt.png",
+    "truth": "inv-06-receipt.json",
+    "doc_type": "invoice",
+    "notes": "Narrow thermal-receipt style in a monospace font; recipient has no address.",
+    "expect_flags": [],
+    "bytes": 105759
+  }
+]

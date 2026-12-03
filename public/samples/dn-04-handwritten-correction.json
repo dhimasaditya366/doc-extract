@@ -1,0 +1,56 @@
+{
+  "doc_type": "delivery_note",
+  "doc_number": "SJ/SHM/2611/0207",
+  "doc_date": "2026-11-20",
+  "due_date": null,
+  "po_number": "PO/KTP/2611/0119",
+  "currency": null,
+  "issuer": {
+    "name": "PT Selaras Hidrolik Mandiri",
+    "address": "Ruko Galaxy Blok B No. 12, Jl. Pahlawan, Sidoarjo 61213",
+    "tax_id": "04.111.222.3-643.000"
+  },
+  "recipient": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "line_items": [
+    {
+      "description": "Hydraulic hose 1/2\" SAE 100R2, per metre",
+      "quantity": 48,
+      "unit": "m",
+      "unit_price": null,
+      "amount": null
+    },
+    {
+      "description": "Hose fitting JIC 1/2\" female swivel",
+      "quantity": 40,
+      "unit": "pcs",
+      "unit_price": null,
+      "amount": null
+    },
+    {
+      "description": "Pressure gauge 0-250 bar, glycerin filled",
+      "quantity": 5,
+      "unit": "pcs",
+      "unit_price": null,
+      "amount": null
+    },
+    {
+      "description": "Ball valve 1/2\" BSP, 350 bar",
+      "quantity": 8,
+      "unit": "pcs",
+      "unit_price": null,
+      "amount": null
+    }
+  ],
+  "subtotal": null,
+  "tax_amount": null,
+  "total": null,
+  "delivery": {
+    "vehicle_plate": "W 1290 NC",
+    "driver_name": "Agus Salim",
+    "received_by": "Rina"
+  }
+}

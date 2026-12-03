@@ -1,0 +1,45 @@
+{
+  "doc_type": "purchase_order",
+  "doc_number": "PO/KTP/2611/0131",
+  "doc_date": "2026-11-09",
+  "due_date": null,
+  "po_number": null,
+  "currency": "USD",
+  "issuer": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "recipient": {
+    "name": "Oakridge Bearing Co.",
+    "address": "Unit 7, 220 Harbour Road, Penang 11600, Malaysia",
+    "tax_id": null
+  },
+  "line_items": [
+    {
+      "description": "Tapered roller bearing 30205",
+      "quantity": 80,
+      "unit": "pcs",
+      "unit_price": 6.4,
+      "amount": 512.0
+    },
+    {
+      "description": "Pillow block bearing UCP 205",
+      "quantity": 24,
+      "unit": "pcs",
+      "unit_price": 15.25,
+      "amount": 366.0
+    },
+    {
+      "description": "Lithium grease EP2, 400 g cartridge",
+      "quantity": 36,
+      "unit": "pcs",
+      "unit_price": 4.1,
+      "amount": 147.6
+    }
+  ],
+  "subtotal": 1025.6,
+  "tax_amount": 0.0,
+  "total": 1025.6,
+  "delivery": null
+}

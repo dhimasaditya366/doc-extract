@@ -1,0 +1,52 @@
+{
+  "doc_type": "invoice",
+  "doc_number": "LIS-INV-26-0418",
+  "doc_date": "2026-11-04",
+  "due_date": "2026-12-04",
+  "po_number": "PO/KTP/2610/0087",
+  "currency": "USD",
+  "issuer": {
+    "name": "Larkspur Industrial Supply Pte. Ltd.",
+    "address": "18 Tuas Loop #04-11, Singapore 638912",
+    "tax_id": "201912345K"
+  },
+  "recipient": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "line_items": [
+    {
+      "description": "Deep groove ball bearing 6204-2RS",
+      "quantity": 200,
+      "unit": "pcs",
+      "unit_price": 3.85,
+      "amount": 770.0
+    },
+    {
+      "description": "Hex socket cap screw M8 x 30, grade 12.9",
+      "quantity": 1500,
+      "unit": "pcs",
+      "unit_price": 0.21,
+      "amount": 315.0
+    },
+    {
+      "description": "Linear guide rail 20 mm, 1000 mm length",
+      "quantity": 6,
+      "unit": "pcs",
+      "unit_price": 74.5,
+      "amount": 447.0
+    },
+    {
+      "description": "Freight & handling",
+      "quantity": 1,
+      "unit": "lot",
+      "unit_price": 120.0,
+      "amount": 120.0
+    }
+  ],
+  "subtotal": 1652.0,
+  "tax_amount": 0.0,
+  "total": 1652.0,
+  "delivery": null
+}

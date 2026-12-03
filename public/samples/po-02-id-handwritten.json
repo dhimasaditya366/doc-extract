@@ -1,0 +1,45 @@
+{
+  "doc_type": "purchase_order",
+  "doc_number": "PO/KTP/2611/0125",
+  "doc_date": "2026-11-14",
+  "due_date": null,
+  "po_number": null,
+  "currency": "IDR",
+  "issuer": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "recipient": {
+    "name": "CV Arunika Kemasan",
+    "address": "Jl. Raya Narogong Km 9 No. 21, Bantar Gebang, Bekasi 17151",
+    "tax_id": "02.468.135.7-432.000"
+  },
+  "line_items": [
+    {
+      "description": "Plastic crate 60x40x30, blue",
+      "quantity": 120,
+      "unit": "pcs",
+      "unit_price": 64500,
+      "amount": 7740000
+    },
+    {
+      "description": "Label sticker roll 100x150 mm",
+      "quantity": 30,
+      "unit": "roll",
+      "unit_price": 42000,
+      "amount": 1260000
+    },
+    {
+      "description": "Strapping band PP 15 mm",
+      "quantity": 10,
+      "unit": "roll",
+      "unit_price": 175000,
+      "amount": 1750000
+    }
+  ],
+  "subtotal": 10750000,
+  "tax_amount": 1182500.0,
+  "total": 11932500.0,
+  "delivery": null
+}

@@ -1,0 +1,45 @@
+{
+  "doc_type": "invoice",
+  "doc_number": "AK/FKT/2611/0153",
+  "doc_date": "2026-11-12",
+  "due_date": "2026-12-12",
+  "po_number": "PO/KTP/2611/0102",
+  "currency": "IDR",
+  "issuer": {
+    "name": "CV Arunika Kemasan",
+    "address": "Jl. Raya Narogong Km 9 No. 21, Bantar Gebang, Bekasi 17151",
+    "tax_id": "02.468.135.7-432.000"
+  },
+  "recipient": {
+    "name": "PT Kalimaya Teknik Presisi",
+    "address": "Jl. Industri Selatan Blok C-7, Cikarang, Bekasi 17530",
+    "tax_id": "01.234.567.8-431.000"
+  },
+  "line_items": [
+    {
+      "description": "Kardus double wall 60x40x40 cm",
+      "quantity": 800,
+      "unit": "pcs",
+      "unit_price": 9750,
+      "amount": 7800000
+    },
+    {
+      "description": "Pallet kayu 120x100 cm (heat treated)",
+      "quantity": 40,
+      "unit": "pcs",
+      "unit_price": 185000,
+      "amount": 7400000
+    },
+    {
+      "description": "Stretch film 50 cm x 300 m",
+      "quantity": 24,
+      "unit": "roll",
+      "unit_price": 98500,
+      "amount": 2364000
+    }
+  ],
+  "subtotal": 17564000,
+  "tax_amount": 1932040.0,
+  "total": 19496040.0,
+  "delivery": null
+}
